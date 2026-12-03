@@ -1,0 +1,52 @@
+1. Check SMPS is working properly or not and give me steps for Activate Window 
+Answer:
+Make sure the wall outlet and power cable work, and set the SMPS rear switch to I if it has one.
+If the PC starts and stays on reliably, the SMPS is likely working.
+Sudden shutdowns, failure to start, or unusual noises may indicate a problem, but other components can cause similar symptoms too.
+Don’t open the SMPS. Have a technician test it with a PSU tester or known-good replacement.
+
+Activate Windows 11
+1. Connect to the internet.
+2. Open Settings → System → Activation.
+3. If you have a valid Windows 11 Home product key, select Change product key and enter it.
+4. If Windows was previously activated on this laptop, select Troubleshoot on the Activation page and sign in with the Microsoft account linked to its digital       license.
+5. If you don’t have a license, use Go to Store on the Activation page to obtain one.
+
+
+2. Open Device Manager using only a Run command.
+Answer:
+devmgmt.msc
+
+3. Open Control Panel using only a Run command.
+Answer:
+control
+
+4. Open Disk Management using only a Run command.
+Answer:
+diskmgmt.msc
+
+5. Display the currently logged-in user using CMD.
+Answer:
+whoami
+
+6. Display the IP Address of the system.
+Answer:
+ipconfig
+
+7. Clear the CMD screen.
+Answer:
+cls
+
+8. Display saved Wi-Fi profiles.and find anyone wifi password using command
+generate battery report.
+Answer:
+Display saved Wi‑Fi profile names:-
+netsh wlan show profiles
+
+View a saved Wi‑Fi password:-
+netsh wlan show profile name="ProfileName" key=clear
+
+Generate a battery report:-
+powercfg /batteryreport
+
+
